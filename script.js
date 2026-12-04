@@ -1,7 +1,7 @@
 /* ===== EDIT THESE ===== */
 const PHONE_DISPLAY = "+91 8010351879";   // shown on the site
-const WHATSAPP_NUMBER = "918010351879";    // digits only, with country code (91)
-const PHONE_TEL = "+917796597355";         // for tap-to-call
+const WHATSAPP_NUMBER = "918669855159";    // digits only, with country code (91)
+const PHONE_TEL = "+91XXXXXXXXXX";         // for tap-to-call
 
 /* Image slots -> files in the /images folder. Replace files, keep names (or edit here). */
 const IMAGES = {
